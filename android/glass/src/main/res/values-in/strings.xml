@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Label pembaca layar dan teks tombol bawaan komponen kaca (Bahasa Indonesia) -->
+<resources>
+  <string name="glass_back">Kembali</string>
+  <string name="glass_close">Tutup</string>
+  <string name="glass_cancel">Batal</string>
+  <string name="glass_done">Selesai</string>
+  <string name="glass_ok">OK</string>
+  <string name="glass_resize">Ubah ukuran</string>
+  <string name="glass_tab_badge">%1$s, %2$d belum dibaca</string>
+</resources>

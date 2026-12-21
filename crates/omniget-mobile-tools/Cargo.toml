@@ -1,0 +1,60 @@
+[package]
+name = "omniget-mobile-tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "OmniGet tools for the phone apps: the desktop superpowers' pure Rust logic (devtools, API client, scrape, PDF, data converter, palette, motion, board, IPTV, subtitles, file transfer, research, free books, icons, fonts) behind one JSON call"
+publish = false
+
+[features]
+# Test builds on a computer only: also trust the computer's own certificates (SSL_CERT_FILE / system store), for
+# networks that re-sign TLS through a proxy. The app never turns this on; on phones the built-in roots are used.
+host-native-roots = ["reqwest/rustls-tls-native-roots"]
+
+[dependencies]
+qrcode = { version = "0.14", default-features = false, features = ["svg"] }
+anyhow.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+base64 = "0.22"
+chrono = { version = "0.4", default-features = false, features = ["std", "clock", "serde"] }
+md-5 = "0.11"
+sha1 = "0.11"
+sha2 = "0.11"
+hex = "0.4"
+uuid = { version = "1", features = ["v4", "serde"] }
+urlencoding = "2"
+url = "2"
+regex = "1"
+once_cell = "1"
+rand = "0.9"
+futures = "0.3"
+scraper = "0.27"
+quick-xml = "0.42"
+roxmltree = "0.21.1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "stream"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+suppaftp = { version = "12.2", default-features = false, features = ["tokio-rustls-ring"] }
+russh = { version = "0.65", default-features = false, features = ["ring", "rsa"] }
+russh-sftp = "3"
+pdfcraft-cos = { path = "../../vendor/pdfcraft/cos" }
+pdfcraft-filters = { path = "../../vendor/pdfcraft/filters" }
+pdfcraft-organize = { path = "../../vendor/pdfcraft/organize" }
+
+blake3 = "1"
+chardetng = "0.1"
+csv = "1"
+encoding_rs = "0.8"
+flate2 = "1"
+plist = "1"
+serde_yaml = "0.9.34"
+tempfile = "3"
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12", "logging"] }
+toml = { version = "0.8", features = ["preserve_order"] }
+zip = { version = "9.0.5", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]

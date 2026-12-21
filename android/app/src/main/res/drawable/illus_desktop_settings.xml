@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder (original illustration was a binary file not included in the source pack) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp" android:height="160dp"
+    android:viewportWidth="240" android:viewportHeight="160">
+  <path android:fillColor="#33808080" android:pathData="M20,10h200a10,10 0 0 1 10,10v100a10,10 0 0 1 -10,10h-200a10,10 0 0 1 -10,-10v-100a10,10 0 0 1 10,-10z"/>
+  <path android:fillColor="#FFF26B1F" android:pathData="M30,28h80v8h-80z"/>
+  <path android:fillColor="#66808080" android:pathData="M30,48h180v6h-180zM30,64h150v6h-150zM30,80h165v6h-165z"/>
+  <path android:fillColor="#55808080" android:pathData="M95,130h50l8,20h-66z"/>
+</vector>

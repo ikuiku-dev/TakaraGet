@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gambar demo dan ilustrasi dipakai lewat when(...) di Parts.kt; jaga supaya penyusut resource tidak salah buang. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/still_*,@drawable/illus_*,@drawable/site_*,@font/geist_*" />

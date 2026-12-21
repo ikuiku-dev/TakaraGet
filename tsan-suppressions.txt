@@ -1,0 +1,9 @@
+# ThreadSanitizer suppressions for the mobile workspace (used by the race-condition gate, see docs/gates).
+#
+# tokio's IO driver hands each registered socket/pipe to the driver thread through the kernel: the task thread
+# allocates an Arc<ScheduledIo>, passes its address to epoll_ctl as the token, and the driver thread gets it back
+# from epoll_wait. The kernel call is the synchronisation, and TSan cannot see it, so it reports the first
+# readiness update as a race with the allocation. Known false positive (tokio-rs/tokio issues 2087, 6022).
+# Only this hand-off inside tokio is suppressed; nothing in OmniGet's own code.
+race:tokio::runtime::io::driver::dispatch_event
+race:tokio::runtime::io::scheduled_io::ScheduledIo>::set_readiness

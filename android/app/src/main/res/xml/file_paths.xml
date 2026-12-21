@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider 能给出去的目录：Android 8–9 存下来的文件（App 的外部目录）、还没存进系统的下载 -->
+<paths>
+  <external-files-path name="saved" path="." />
+  <files-path name="downloads" path="downloads/" />
+  <!-- 工具页：选进来的文件副本和结果（PDF、去背景 PNG、录屏、剪好的视频），分享给别的 App -->
+  <cache-path name="tools" path="tools/" />
+  <files-path name="tool-files" path="tools/" />
+</paths>
